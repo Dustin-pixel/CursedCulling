@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "axis=y": { "model": "createcursed:block/curse_ward" },
+    "axis=x": { "model": "createcursed:block/curse_ward", "x": 90, "y": 90 },
+    "axis=z": { "model": "createcursed:block/curse_ward", "x": 90 }
+  }
+}

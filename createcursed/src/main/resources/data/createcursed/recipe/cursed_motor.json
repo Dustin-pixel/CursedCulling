@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [" S ", "RCR", " P "],
+  "key": {
+    "S": { "item": "create:shaft" },
+    "R": { "item": "cursedculling:cursed_remnant" },
+    "C": { "item": "create:brass_casing" },
+    "P": { "item": "create:fluid_pipe" }
+  },
+  "result": { "id": "createcursed:cursed_motor", "count": 1 }
+}

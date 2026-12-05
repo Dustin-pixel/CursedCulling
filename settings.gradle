@@ -11,3 +11,6 @@ plugins {
 }
 
 rootProject.name = 'cursedculling'
+
+// Create: Cursed, the Create addon that depends on Cursed Culling.
+include 'createcursed'

@@ -17,5 +17,8 @@ jobs:
       - run: chmod +x gradlew && ./gradlew build --stacktrace
       - uses: actions/upload-artifact@v4
         with:
-          name: cursedculling-jar
-          path: build/libs/*.jar
+          name: mod-jars
+          path: |
+            build/libs/*.jar
+            createcursed/build/libs/*.jar
+            !**/*-sources.jar

@@ -1,6 +1,8 @@
 package com.cursedculling.entity;
 
 import com.cursedculling.Balance;
+import com.cursedculling.api.CurseSpawnEvent;
+import net.neoforged.neoforge.common.NeoForge;
 import com.cursedculling.registry.ModEntities;
 import net.minecraft.core.BlockPos;
 import net.minecraft.server.level.ServerLevel;
@@ -55,10 +57,13 @@ public final class CurseSpawner {
             if (!level.noCollision(ModEntities.CURSE.get().getSpawnAABB(x + 0.5, y, z + 0.5))) continue;
             if (level.getNearestPlayer(x + 0.5, y, z + 0.5, 12.0, false) != null) continue;
 
+            CurseGrade grade = CurseGrade.random(random);
+            if (NeoForge.EVENT_BUS.post(new CurseSpawnEvent(level, pos, grade)).isCanceled()) return;
+
             CurseEntity curse = ModEntities.CURSE.get().create(level);
             if (curse == null) return;
             curse.moveTo(x + 0.5, y, z + 0.5, random.nextFloat() * 360f, 0f);
-            curse.setGrade(CurseGrade.random(random));
+            curse.setGrade(grade);
             level.addFreshEntity(curse);
             return;
         }

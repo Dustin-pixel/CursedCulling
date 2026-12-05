@@ -1,0 +1,22 @@
+{
+  "itemGroup.createcursed": "Create: Cursed",
+  "fluid.createcursed.cursed_energy": "Liquid Cursed Energy",
+  "fluid_type.createcursed.cursed_energy": "Liquid Cursed Energy",
+  "block.createcursed.cursed_energy": "Liquid Cursed Energy",
+  "item.createcursed.cursed_energy_bucket": "Liquid Cursed Energy Bucket",
+  "block.createcursed.cursed_motor": "Cursed Motor",
+  "block.createcursed.cursed_link": "Cursed Link",
+  "block.createcursed.curse_ward": "Curse Ward",
+  "item.createcursed.cursed_harness": "Cursed Harness",
+  "item.createcursed.cursed_blade": "Cursed Blade",
+  "createcursed.cursed_motor.rotation_speed": "Rotation Speed",
+  "createcursed.goggles.cursed_energy": "Liquid cursed energy:",
+  "createcursed.goggles.no_fuel": "Out of cursed energy",
+  "createcursed.goggles.ward_active": "Veil active, radius %s blocks",
+  "createcursed.goggles.ward_inactive": "Veil down: needs rotation",
+  "createcursed.cursed_link.stored": "Cursed energy reachable: %s",
+  "createcursed.cursed_harness.bound": "Harness bound to this Cursed Link",
+  "createcursed.cursed_harness.unbound": "Not linked",
+  "createcursed.cursed_harness.linked": "Linked to %s, %s, %s (%s)",
+  "createcursed.cursed_harness.hint": "Sneak-use on a Cursed Link to bind. Channel at full CE to bank energy."
+}

@@ -1,0 +1,10 @@
+{
+  "type": "create:filling",
+  "ingredients": [
+    { "item": "minecraft:iron_sword" },
+    { "type": "neoforge:tag", "amount": 1000, "tag": "c:cursed_energy" }
+  ],
+  "results": [
+    { "id": "createcursed:cursed_blade" }
+  ]
+}

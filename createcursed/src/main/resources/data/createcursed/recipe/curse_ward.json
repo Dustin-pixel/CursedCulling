@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [" R ", "ASA", " R "],
+  "key": {
+    "R": { "item": "cursedculling:cursed_remnant" },
+    "A": { "item": "create:andesite_casing" },
+    "S": { "item": "create:shaft" }
+  },
+  "result": { "id": "createcursed:curse_ward", "count": 1 }
+}

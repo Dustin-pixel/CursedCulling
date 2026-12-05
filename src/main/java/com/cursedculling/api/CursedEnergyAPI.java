@@ -4,7 +4,10 @@ import com.cursedculling.energy.CursedEnergyData;
 import com.cursedculling.energy.CursedEnergyLogic;
 import com.cursedculling.energy.SorcererGrade;
 import com.cursedculling.registry.ModDamageTypes;
+import net.minecraft.core.registries.Registries;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.world.item.Item;
 import net.minecraft.tags.TagKey;
 import net.minecraft.world.damagesource.DamageSource;
 import net.minecraft.world.damagesource.DamageType;
@@ -25,6 +28,10 @@ public final class CursedEnergyAPI {
 
     /** Damage types in this tag hurt curses at full strength. Add yours via a datapack tag. */
     public static final TagKey<DamageType> EXORCISING_DAMAGE = ModDamageTypes.EXORCISING;
+
+    /** Melee weapons in this item tag hurt curses at full strength. */
+    public static final TagKey<Item> CURSED_TOOLS =
+            TagKey.create(Registries.ITEM, ResourceLocation.fromNamespaceAndPath("cursedculling", "cursed_tools"));
 
     public static float getEnergy(Player player) { return data(player).getEnergy(); }
     public static float getMaxEnergy(Player player) { return data(player).getMaxEnergy(); }
@@ -59,10 +66,10 @@ public final class CursedEnergyAPI {
     /** True if this damage would hurt a curse at full strength. */
     public static boolean isExorcising(DamageSource source) {
         if (source.is(EXORCISING_DAMAGE)) return true;
-        // Melee punches from a reinforced sorcerer carry cursed energy.
+        // Melee hits carry cursed energy when the sorcerer is reinforced or swings a cursed tool.
         return source.getDirectEntity() instanceof Player player
                 && source.getEntity() == player
-                && data(player).isReinforced();
+                && (data(player).isReinforced() || player.getMainHandItem().is(CURSED_TOOLS));
     }
 
     private static CursedEnergyData data(Player player) {

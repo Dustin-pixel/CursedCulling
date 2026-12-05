@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [" E ", "RCR", " P "],
+  "key": {
+    "E": { "item": "minecraft:ender_pearl" },
+    "R": { "item": "cursedculling:cursed_remnant" },
+    "C": { "item": "create:copper_casing" },
+    "P": { "item": "create:fluid_pipe" }
+  },
+  "result": { "id": "createcursed:cursed_link", "count": 1 }
+}

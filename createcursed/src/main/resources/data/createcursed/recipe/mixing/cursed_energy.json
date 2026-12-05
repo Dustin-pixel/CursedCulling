@@ -1,0 +1,11 @@
+{
+  "type": "create:mixing",
+  "heat_requirement": "heated",
+  "ingredients": [
+    { "item": "cursedculling:cursed_remnant" },
+    { "type": "neoforge:tag", "amount": 250, "tag": "minecraft:water" }
+  ],
+  "results": [
+    { "amount": 250, "id": "createcursed:cursed_energy" }
+  ]
+}

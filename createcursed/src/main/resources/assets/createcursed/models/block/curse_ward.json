@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "createcursed:block/curse_ward_end",
+    "side": "createcursed:block/curse_ward_side"
+  }
+}

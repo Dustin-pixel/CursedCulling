@@ -1,0 +1,26 @@
+modLoader = "javafml"
+loaderVersion = "[1,)"
+license = "All Rights Reserved"
+
+[[mods]]
+modId = "cursedculling"
+version = "0.1.0"
+displayName = "Cursed Culling"
+authors = "You"
+description = '''
+Cursed energy, reinforcement, cursed energy output, Reverse Cursed Technique and the curses that haunt villages.
+'''
+
+[[dependencies.cursedculling]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1.0,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.cursedculling]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1,1.21.2)"
+ordering = "NONE"
+side = "BOTH"

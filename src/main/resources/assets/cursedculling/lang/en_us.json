@@ -1,0 +1,17 @@
+{
+  "key.categories.cursedculling": "Cursed Culling",
+  "key.cursedculling.channel": "Channel Cursed Energy (hold)",
+  "key.cursedculling.reinforce": "Toggle Reinforcement",
+  "key.cursedculling.output": "Cursed Energy Output",
+  "key.cursedculling.rct": "Reverse Cursed Technique (hold)",
+  "key.cursedculling.rct_output": "RCT Output",
+
+  "entity.cursedculling.curse": "Curse",
+  "item.cursedculling.cursed_remnant": "Cursed Remnant",
+  "item.cursedculling.curse_spawn_egg": "Curse Spawn Egg",
+
+  "death.attack.cursedculling.cursed_energy": "%1$s was torn apart by cursed energy",
+  "death.attack.cursedculling.cursed_energy.player": "%1$s was blasted by %2$s's cursed energy",
+  "death.attack.cursedculling.positive_energy": "%1$s was erased by positive energy",
+  "death.attack.cursedculling.positive_energy.player": "%1$s was erased by %2$s's positive energy"
+}

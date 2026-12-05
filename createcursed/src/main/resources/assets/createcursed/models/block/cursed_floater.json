@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "createcursed:block/cursed_floater_top",
+    "bottom": "createcursed:block/cursed_floater_bottom",
+    "side": "createcursed:block/cursed_floater_side"
+  }
+}

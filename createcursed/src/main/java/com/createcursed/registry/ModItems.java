@@ -28,6 +28,11 @@ public final class ModItems {
     public static final DeferredItem<BlockItem> CURSE_WARD = ITEMS.register("curse_ward",
             () -> new BlockItem(ModBlocks.CURSE_WARD.get(), new Item.Properties()));
 
+    public static final DeferredItem<BlockItem> CURSED_THRUSTER = ITEMS.register("cursed_thruster",
+            () -> new BlockItem(ModBlocks.CURSED_THRUSTER.get(), new Item.Properties()));
+    public static final DeferredItem<BlockItem> CURSED_FLOATER = ITEMS.register("cursed_floater",
+            () -> new BlockItem(ModBlocks.CURSED_FLOATER.get(), new Item.Properties()));
+
     /** Worn in the chest slot (or a Curios back slot); links you to a Cursed Link's storage. */
     public static final DeferredItem<CursedHarnessItem> CURSED_HARNESS = ITEMS.register("cursed_harness",
             () -> new CursedHarnessItem(new Item.Properties().stacksTo(1).rarity(Rarity.UNCOMMON)));

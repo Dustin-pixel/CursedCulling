@@ -18,5 +18,10 @@
   "createcursed.cursed_harness.bound": "Harness bound to this Cursed Link",
   "createcursed.cursed_harness.unbound": "Not linked",
   "createcursed.cursed_harness.linked": "Linked to %s, %s, %s (%s)",
-  "createcursed.cursed_harness.hint": "Sneak-use on a Cursed Link to bind. Channel at full CE to bank energy."
+  "createcursed.cursed_harness.hint": "Sneak-use on a Cursed Link to bind. Channel at full CE to bank energy.",
+  "block.createcursed.cursed_thruster": "Cursed Thruster",
+  "block.createcursed.cursed_floater": "Cursed Floater",
+  "createcursed.cursed_thruster.status": "Throttle %s/15 \u00b7 %s mB cursed energy",
+  "createcursed.cursed_floater.inactive": "Floater off (redstone or no fuel) \u00b7 %s mB cursed energy",
+  "createcursed.cursed_floater.target": "Hovering at Y %s \u00b7 %s mB cursed energy"
 }

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "side": "createcursed:block/cursed_thruster_side",
+    "back": "createcursed:block/cursed_thruster_back",
+    "nozzle": "createcursed:block/cursed_thruster_nozzle",
+    "particle": "createcursed:block/cursed_thruster_side"
+  },
+  "elements": [
+    {
+      "from": [1, 1, 5], "to": [15, 15, 16],
+      "faces": {
+        "north": { "uv": [1, 1, 15, 15], "texture": "#back" },
+        "south": { "uv": [1, 1, 15, 15], "texture": "#back", "cullface": "south" },
+        "east":  { "uv": [0, 1, 11, 15], "texture": "#side" },
+        "west":  { "uv": [5, 1, 16, 15], "texture": "#side" },
+        "up":    { "uv": [1, 5, 15, 16], "texture": "#side" },
+        "down":  { "uv": [1, 0, 15, 11], "texture": "#side" }
+      }
+    },
+    {
+      "from": [3, 3, 0], "to": [13, 13, 5],
+      "faces": {
+        "north": { "uv": [3, 3, 13, 13], "texture": "#nozzle" },
+        "east":  { "uv": [0, 3, 5, 13], "texture": "#side" },
+        "west":  { "uv": [0, 3, 5, 13], "texture": "#side" },
+        "up":    { "uv": [3, 0, 13, 5], "texture": "#side" },
+        "down":  { "uv": [3, 0, 13, 5], "texture": "#side" }
+      }
+    }
+  ]
+}

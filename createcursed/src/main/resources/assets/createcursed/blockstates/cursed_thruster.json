@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "facing=north": { "model": "createcursed:block/cursed_thruster" },
+    "facing=south": { "model": "createcursed:block/cursed_thruster", "y": 180 },
+    "facing=east":  { "model": "createcursed:block/cursed_thruster", "y": 90 },
+    "facing=west":  { "model": "createcursed:block/cursed_thruster", "y": 270 },
+    "facing=up":    { "model": "createcursed:block/cursed_thruster", "x": 270 },
+    "facing=down":  { "model": "createcursed:block/cursed_thruster", "x": 90 }
+  }
+}

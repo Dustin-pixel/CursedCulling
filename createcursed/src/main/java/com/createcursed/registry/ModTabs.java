@@ -22,6 +22,8 @@ public final class ModTabs {
                         output.accept(ModItems.CURSED_MOTOR.get());
                         output.accept(ModItems.CURSED_LINK.get());
                         output.accept(ModItems.CURSE_WARD.get());
+                        output.accept(ModItems.CURSED_THRUSTER.get());
+                        output.accept(ModItems.CURSED_FLOATER.get());
                         output.accept(ModItems.CURSED_HARNESS.get());
                         output.accept(ModItems.CURSED_BLADE.get());
                         output.accept(ModItems.CURSED_ENERGY_BUCKET.get());

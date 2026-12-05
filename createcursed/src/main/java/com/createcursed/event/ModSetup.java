@@ -32,5 +32,9 @@ public final class ModSetup {
                 (be, side) -> be.getTank());
         event.registerBlockEntity(Capabilities.FluidHandler.BLOCK, ModBlockEntities.CURSED_LINK.get(),
                 (be, side) -> be.getBuffer());
+        event.registerBlockEntity(Capabilities.FluidHandler.BLOCK, ModBlockEntities.CURSED_THRUSTER.get(),
+                (be, side) -> be.getTank());
+        event.registerBlockEntity(Capabilities.FluidHandler.BLOCK, ModBlockEntities.CURSED_FLOATER.get(),
+                (be, side) -> be.getTank());
     }
 }

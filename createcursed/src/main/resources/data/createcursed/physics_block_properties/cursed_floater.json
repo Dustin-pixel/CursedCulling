@@ -1,0 +1,4 @@
+{
+  "selector": "createcursed:cursed_floater",
+  "properties": { "sable:mass": 0.5 }
+}

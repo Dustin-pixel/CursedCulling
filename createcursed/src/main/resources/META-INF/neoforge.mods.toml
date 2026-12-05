@@ -45,3 +45,17 @@ type = "optional"
 versionRange = "[9.0.0,)"
 ordering = "NONE"
 side = "BOTH"
+
+[[dependencies.createcursed]]
+modId = "sable"
+type = "required"
+versionRange = "[2.0.0,)"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.createcursed]]
+modId = "aeronautics"
+type = "required"
+versionRange = "[1.2.0,)"
+ordering = "AFTER"
+side = "BOTH"

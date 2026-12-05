@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["RCR", "RTR", " B "],
+  "key": {
+    "R": { "item": "cursedculling:cursed_remnant" },
+    "C": { "item": "create:brass_casing" },
+    "T": { "item": "create:fluid_tank" },
+    "B": { "item": "minecraft:blaze_rod" }
+  },
+  "result": { "id": "createcursed:cursed_thruster", "count": 1 }
+}

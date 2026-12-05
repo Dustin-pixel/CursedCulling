@@ -14,6 +14,8 @@ def ponder_version = '1.0.82+mc1.21.1'
 def flywheel_version = '1.0.6'
 def registrate_version = 'MC1.21-1.3.0+67'
 def curios_version = '9.5.1+1.21.1'
+def sable_version = '2.0.3'
+def sable_companion_version = '1.6.0'
 
 base {
     archivesName = mod_id
@@ -26,6 +28,8 @@ repositories {
     maven { url = 'https://maven.ithundxr.dev/snapshots' }                       // Registrate
     maven { url = 'https://raw.githubusercontent.com/Fuzss/modresources/main/maven' } // config API port (Ponder)
     maven { url = 'https://maven.theillusivec4.top/' }                           // Curios
+    maven { url = 'https://maven.ryanhcode.dev/releases' }                       // Sable (Aeronautics physics)
+    maven { url = 'https://maven.blamejared.com' }                               // Veil (Sable dependency)
 }
 
 neoForge {
@@ -69,6 +73,11 @@ dependencies {
     // Curios is optional: compile against its API, run with it in dev.
     compileOnly("top.theillusivec4.curios:curios-neoforge:${curios_version}:api")
     runtimeOnly("top.theillusivec4.curios:curios-neoforge:${curios_version}")
+
+    // Sable: the physics engine Create Aeronautics ships run on. Compile against it only;
+    // install Sable + Aeronautics in the game instance (dev runs: drop the jars in run/mods).
+    compileOnly("dev.ryanhcode.sable:sable-neoforge-1.21.1:${sable_version}") { transitive = false }
+    compileOnly("dev.ryanhcode.sable-companion:sable-companion-common-1.21.1:${sable_companion_version}") { transitive = false }
 }
 
 tasks.withType(JavaCompile).configureEach {
